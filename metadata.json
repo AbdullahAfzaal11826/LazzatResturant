@@ -1,0 +1,8 @@
+{
+  "name": "LAZAT RESTAURANT",
+  "description": "Authentic Pakistani Punjabi restaurant featuring online food ordering, real-time order tracking, table reservations, payment gateway adapters, and a complete admin management platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

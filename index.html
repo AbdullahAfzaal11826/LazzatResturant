@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0B0B0B" />
+    <title>LAZAT RESTAURANT — The Real Taste of Punjab</title>
+    <meta name="description" content="LAZAT — Har Niwal Mein Asli Punjabi Zaika. Order authentic Pakistani Karahi, Charcoal BBQ, Roghni Naan, and reserve your table online." />
+    <meta property="og:title" content="LAZAT RESTAURANT — The Real Taste of Punjab" />
+    <meta property="og:description" content="Authentic Pakistani Punjabi cuisine, online food ordering, table reservations, and real-time order tracking." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('lazat_theme');
+          var theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+          var root = document.documentElement;
+          root.classList.remove('light', 'dark');
+          root.classList.add(theme);
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', theme === 'light' ? '#FAF7F2' : '#0B0B0B');
+        } catch (e) {}
+      })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "LAZAT RESTAURANT",
+        "description": "Authentic Pakistani and Punjabi restaurant serving sizzling iron-wok karahi, charcoal grills, hand-stretched tandoori naan, and fresh lassi in Lahore.",
+        "servesCuisine": ["Pakistani", "Punjabi", "Halal", "BBQ", "Karahi"],
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Plot 48, Block C-3, Main Boulevard Gulberg III",
+          "addressLocality": "Lahore",
+          "addressCountry": "PK"
+        },
+        "telephone": "+92-42-3578-4920",
+        "openingHours": "Mo-Su 12:00-00:30"
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body class="antialiased selection:bg-[#B5121B] selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
